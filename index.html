@@ -1,0 +1,62 @@
+﻿ 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071B43">
+  <title>Waxtuyi Julli</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="app">
+    <header>
+      <h1>Heures de prière — <span id="location-name">Fatick</span></h1>
+    </header>
+
+    <section id="location-controls">
+      <button id="detect-location" type="button">
+        &#128205; Détecter ma position
+      </button>
+
+      <section id="travel-panel" class="hidden">
+        <h2>Changement de position</h2>
+        <p id="travel-message">Choisissez votre destination.</p>
+        <div id="travel-options"></div>
+        <button id="return-home" type="button">
+          Retour à Fatick
+        </button>
+      </section>
+    </section>
+
+    <section class="prayer-card previous">
+      <p>Previous Prayer</p>
+      <h2 id="previous-name">Subë</h2>
+      <div id="previous-time">06:30</div>
+    </section>
+
+    <section class="prayer-card coming">
+      <p>Coming Prayer</p>
+      <h2 id="coming-name">Tisbaar</h2>
+      <div id="coming-time">14:15</div>
+    </section>
+
+    <section id="alert" class="alert hidden">
+      <h2>ALERTE PRIÈRE</h2>
+      <p id="alert-name">Tisbaar</p>
+      <p id="alert-message">C'est bientôt l'heure de la prière</p>
+      <button id="dismiss-alert">Fermer</button>
+    </section>
+  </main>
+
+  <script src="locations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+

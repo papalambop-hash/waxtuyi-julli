@@ -1,0 +1,135 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #071B43;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#app {
+  max-width: 600px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.prayer-card {
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 22px;
+  text-align: center;
+}
+
+.prayer-card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.prayer-card h2 {
+  font-size: 42px;
+  margin: 12px;
+}
+
+.prayer-card div {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.previous {
+  background: #18365E;
+}
+
+.coming {
+  background: #FACC15;
+  color: #071B43;
+}
+
+.alert {
+  position: fixed;
+  inset: 10px;
+  background: #FACC15;
+  color: #071B43;
+  border-radius: 24px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 28px;
+  padding: 25px;
+}
+
+.alert button {
+  padding: 20px 35px;
+  font-size: 24px;
+  border: 0;
+  border-radius: 15px;
+  font-weight: bold;
+}
+
+/* LOCATION CONTROLS */
+
+#location-controls {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+#detect-location {
+  padding: 15px 22px;
+  border: 0;
+  border-radius: 14px;
+  background: #FACC15;
+  color: #071B43;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#return-home {
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 12px;
+  background: #18365E;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#travel-panel {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #FACC15;
+  color: #071B43;
+}
+
+#travel-options {
+  display: grid;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+#travel-options button {
+  padding: 13px;
+  border: 0;
+  border-radius: 10px;
+  background: #18365E;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
